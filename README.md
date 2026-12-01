@@ -24,3 +24,21 @@
 - 💬 **Ask me about**: Flutter SDK integration, client/server configuration boundaries, secure SSO architecture, and designing extensible integrations without compromising the host application.
 - 📫 **How to reach me**: [shawnthedon on GitHub](https://github.com/shawnthedon)
 - ⚡ **Fun fact**: I build integrations that make complex platform capabilities feel like a native part of the product—while keeping security boundaries and future scalability in view!
+
+---
+
+- 🔭 **I’m currently working on**: **Relay X Swarm — a Multi-Purpose Suite** for coordinated AI agents, task orchestration, and extensible operational workflows. The goal is to bring multiple capabilities together in one adaptable platform rather than isolate every workflow in a separate application.
+- 🌱 **I’m currently learning**: Multi-agent coordination, resilient workflow orchestration, modular application architecture, and reliable execution across connected services.
+- 👯 **I’m looking to collaborate on**: Agentic systems, AI-powered productivity platforms, swarm orchestration, and modular tools for technical and business operations.
+- 💬 **Ask me about**: Agent swarms, workflow automation, task coordination, and building multi-purpose platforms from reusable modules.
+- 📫 **How to reach me**: [shawnthedon on GitHub](https://github.com/shawnthedon)
+- ⚡ **Fun fact**: The ambition is a unified suite where capabilities work together, while remaining modular enough to adapt to different operational needs!
+
+---
+
+- 🔭 **I’m currently working on**: **MMM — Mobile Development Suite**, a modular, multi-purpose application designed to serve different use cases through configurable modules. The same application can be set up for **security, software development, mobile operations, social networks, gaming, education, and business**—without requiring a separate application for every domain.
+- 🌱 **I’m currently learning**: On-device AI, modular mobile architecture, local-first computing, and secure integration patterns for adaptable mobile experiences.
+- 👯 **I’m looking to collaborate on**: Cross-domain mobile platforms, offline-capable AI tools, modular application ecosystems, and mobile-first developer experiences.
+- 💬 **Ask me about**: Mobile development, local AI, configurable feature modules, and designing one application to support multiple specialised use cases.
+- 📫 **How to reach me**: [shawnthedon on GitHub](https://github.com/shawnthedon)
+- ⚡ **Fun fact**: MMM is built around a simple idea: one application, many possible configurations—select the modules that fit the job and shape the experience around the use case!
